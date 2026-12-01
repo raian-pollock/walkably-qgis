@@ -9,11 +9,11 @@ This plugin loads the free Walkably GIS sample into QGIS, already coloured by sc
 
 Menu Plugins > Walkably, or the Walkably button on the toolbar:
 
-- **Add Walkably cities (Europe).** One point per city for 528 cities in 31 countries, coloured by the typical walking
-  score of the city (0 to 100). Each point carries a link to its city page: use the layer action "Open the Walkably
+- **Add Walkably cities (Europe).** One point per city for 528 cities in 31 countries (the 7 Nov 2026
+  sample; walkably.org now covers 593 cities), coloured by the typical walking score of the city (0 to 100). Each point carries a link to its city page: use the layer action "Open the Walkably
   city page".
 - **Add Walkably sample cells (Hamburg, Barcelona).** The walking score of every street cell in the two sample cities
-  (62,211 cells in Hamburg, 11,124 in Barcelona; each cell is six-sided, 55 m sides). The plugin zooms to the city
+  (62,211 cells in Hamburg, 11,124 in Barcelona; each cell is six-sided, 55 m sides, about 95 m across). The plugin zooms to the city
   that is nearer the middle of your map. Cells exist for these two cities only. The full data is at
   https://walkably.org/data/.
 - **About the Walkably data.** The licence and the credit line.
